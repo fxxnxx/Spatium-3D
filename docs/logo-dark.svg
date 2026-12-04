@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-label="Spatium 3D">
+  <circle cx="64" cy="64" r="45" stroke="#E2B978" stroke-width="3"/>
+  <ellipse cx="64" cy="64" rx="55" ry="24" transform="rotate(-28 64 64)" stroke="#E2B978" stroke-width="3"/>
+  <ellipse cx="64" cy="64" rx="55" ry="24" transform="rotate(28 64 64)" stroke="#E2B978" stroke-width="3"/>
+  <circle cx="64" cy="64" r="10" fill="#E2B978"/>
+  <circle cx="106" cy="39" r="5" fill="#E2B978"/>
+</svg>
