@@ -78,5 +78,3 @@ SHA-256 установщика версии 1.4.0:
 ```text
 f91ed43d73c185f23b5c90681e67d4b9249709a5ef32d2eb08becb5ec73b14fc
 ```
-
-[Скачать SHA256SUMS.txt](https://github.com/fxxnxx/Spatium-3D/releases/latest/download/SHA256SUMS.txt)
