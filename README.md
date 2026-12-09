@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><img src="docs/spatium-wordmark.svg" alt="Spatium" width="520"></h1>
+  <h1><img src="docs/spatium-wordmark.svg" alt="SPATIUM" width="520"></h1>
   <p>Размещайте звук в 3D-сцене, меняйте его характер и собирайте микс.<br>
   VST3 для FL Studio и других DAW на Windows x64.</p>
 
